@@ -19,7 +19,7 @@ rev May 2026).
 |---|---|---|
 | U4 | TPS259474LRPW | Pack-side eFuse / ORing path into VSYS |
 | U5 | TPS259474LRPW | USB-C (VBUS) eFuse / ORing path into VSYS |
-| R48–R55 | 100k 1% 0402 | One EN pulldown per switched rail (RAIL_1…RAIL_8) |
+| R48–R55 | 100k 1% 0402 | EN pull per switched rail — R48 up (OBC rail on at boot), R49–R55 down |
 | TP1–TP3 | Test pad | PACK_PG, USB_PG, VSYS |
 | TP4–TP11 | Test pad | R1_EN…R8_EN |
 | TP12, TP13 | Test pad | PACK_EN, USB_EN |
@@ -65,11 +65,18 @@ The gate MOSFETs are gone; the MCU drives each EN/UVLO node directly through a
 - MCU driving 3.3 V: node reaches 3.22 V, inside the 5 V recommended range for
   the EN/UVLO pin (6.5 V abs max).
 
-The eight switched rails behave the opposite way on purpose: R48–R55 pull each
-rail's EN to GND, so **every switched rail defaults off** and only turns on when
-the MCU drives it high. That is the brownout-safe default the review comment on
-#173 asked for; it is achieved by the pulldown instead of by a MOSFET gate
-pulldown, since the FETs were removed.
+The eight switched rails set their boot state the same way, with the pull on the
+eFuse EN pin instead of a FET gate:
+
+- RAIL_1 (OBC, 3.3 V): R48 pulls EN **up** to +3V3, so the OBC rail comes up at
+  boot with no firmware, which the EPS power-up sequence requires.
+- RAIL_2…RAIL_8: R49–R55 pull EN **down** to GND, so every other switched rail
+  defaults off and only turns on when the controller drives it high.
+
+Both cases hold through an MCU reset or brownout, since the pull — not the GPIO
+— defines the state while the pin floats. That is the behaviour the review
+comment on #173 asked for; it comes from the EN pull instead of a MOSFET gate
+pulldown, because the FETs were removed.
 
 ## Derating
 
@@ -87,7 +94,7 @@ a fraction of each part's own rating for the reviewer to accept or tighten.
 | EN/UVLO pin (MCU driving high) | 3.22 V | 5 V rec / 6.5 V abs | 64 % / 50 % |
 | C10–C17 (incl. dVdt, ITIMER) | ≤8.4 V | 50 V | ≤17 % |
 | R29 (highest-dissipation divider leg) | ≈1.1 mW | 62.5 mW (0402) | 1.7 % |
-| R48–R55 EN pulldowns at 3.3 V | 0.11 mW | 62.5 mW (0402) | 0.2 % |
+| R48–R55 EN pulls at 3.3 V | 0.11 mW | 62.5 mW (0402) | 0.2 % |
 
 Conduction loss in the eFuses at their current limits is 0.64 W (U4) and
 0.30 W (U5) using the 45 mΩ max RON; the junction-temperature check needs the
@@ -103,9 +110,8 @@ package θJA and the real rail load, so it belongs to the layout review.
    than the scaled characterisation point used above.
 4. Compute output slew rate from C11/C16 and the blanking interval from
    C12/C15 (§7.3.5.1, §7.3.5.2) and add both to this file.
-5. The `6.8v` and `4.5v` text notes on the mux sheet do not match any computed
-   trip point (pack OV is 9.02 V, USB OV 5.45 V). Relabel them with what they
-   actually mean (rail nominal/minimum) or delete them.
+5. Keep the OVLO/PG annotations (9 V, 6.5 V pack; 5.5 V, 4.6 V USB) in step with
+   these calculations if any divider value changes.
 6. Root-sheet pins PACK_EN, USB_EN, PACK_PG, USB_PG, VSYS and R1_EN…R8_EN are
    still unconnected: the EPS controller sheet and the rail eFuse sheet do not
    exist yet. These are the remaining ERC errors on `eps.kicad_sch` and cannot
