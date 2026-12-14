@@ -1,3 +1,12 @@
+---
+title: Backplane Keying Scheme
+type: spec
+subsystems: [backplane]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-11'
+---
+
 # Backplane Keying Scheme
 
 ## Document Control

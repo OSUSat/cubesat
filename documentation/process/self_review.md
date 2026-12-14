@@ -1,3 +1,12 @@
+---
+title: Self-Review Log
+type: process
+subsystems: [systems]
+status: active
+authors: [FerretCode]
+updated: '2026-07-05'
+---
+
 # Self-Review Log
 
 ## How to Use This

@@ -1,3 +1,12 @@
+---
+title: OSUSat Shared KiCad Assets & Templates
+type: readme
+subsystems: [backplane]
+status: active
+authors: [ferretcode]
+updated: '2026-09-17'
+---
+
 # OSUSat Shared KiCad Assets & Templates
 
 This directory contains shared KiCad symbols, footprints, 3D models, design rules, library tables, and project templates for the **OSUSat CubeSat** hardware ecosystem.

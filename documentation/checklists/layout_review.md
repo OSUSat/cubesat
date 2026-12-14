@@ -1,3 +1,12 @@
+---
+title: Layout Review Checklist
+type: checklist
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Layout Review Checklist
 *One page. Pass/fail only. Full context: [Schematic & Layout Design Guidelines](../design_guidelines/schematic_layout_design.md)*
 

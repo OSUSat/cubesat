@@ -1,3 +1,12 @@
+---
+title: Schematic & Layout Design Guidelines
+type: design-guideline
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-10-19'
+---
+
 # Schematic & Layout Design Guidelines
 
 ## Document Control

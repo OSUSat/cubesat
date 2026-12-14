@@ -1,3 +1,12 @@
+---
+title: On-Board Computer — subsystem info
+type: subsystem-info
+subsystems: [obc]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-09-14'
+---
+
 # Subsystem Info
 
 # OBC Subsystem
