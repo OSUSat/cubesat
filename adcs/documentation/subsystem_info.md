@@ -1,3 +1,12 @@
+---
+title: Attitude Determination & Control — subsystem info
+type: subsystem-info
+subsystems: [adcs]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Subsystem Info
 
 # ADCS Subsystem

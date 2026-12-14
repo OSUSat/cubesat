@@ -1,3 +1,12 @@
+---
+title: 'RFC 001: Team AI Use Policy'
+type: rfc
+subsystems: [systems]
+status: draft
+authors: [Ethan Eggert]
+updated: '2026-11-23'
+---
+
 # Request For Comment
 
 - Title: RFC 001: Team AI Use Policy

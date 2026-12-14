@@ -1,3 +1,12 @@
+---
+title: 'EPS Subsystem: Project kickoff'
+type: spec
+subsystems: [eps]
+status: active
+authors: [FerretCode]
+updated: '2026-07-05'
+---
+
 # Project kickoff
 
 # EPS Subsystem

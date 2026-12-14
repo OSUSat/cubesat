@@ -1,3 +1,12 @@
+---
+title: Backplane BOM
+type: bom
+subsystems: [backplane]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-11'
+---
+
 # Backplane BOM
 
 ## Document Control

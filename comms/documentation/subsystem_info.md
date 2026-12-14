@@ -1,3 +1,12 @@
+---
+title: Comms & Ground — subsystem info
+type: subsystem-info
+subsystems: [comms]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Subsystem Info
 
 # UHF Comms Subsystem

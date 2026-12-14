@@ -1,3 +1,12 @@
+---
+title: Writing Acceptance Test Procedures (ATPs)
+type: design-guideline
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Writing Acceptance Test Procedures (ATPs)
 
 ## Document Control

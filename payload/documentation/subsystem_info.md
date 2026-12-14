@@ -1,3 +1,12 @@
+---
+title: Payload — subsystem info
+type: subsystem-info
+subsystems: [payload]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Subsystem Info
 
 # Payload Subsystem

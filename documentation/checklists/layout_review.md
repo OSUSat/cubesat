@@ -1,3 +1,12 @@
+---
+title: Layout Review Checklist
+type: checklist
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Layout Review Checklist
 *Pass/fail only.*
 

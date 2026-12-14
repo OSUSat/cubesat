@@ -1,3 +1,12 @@
+---
+title: Backplane Connector Trade Study
+type: trade-study
+subsystems: [backplane]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-11'
+---
+
 # Backplane Connector Trade Study
 
 ## Document Control

@@ -1,3 +1,12 @@
+---
+title: Interface Control Document (ICD)
+type: template
+subsystems: [all]
+status: active
+authors: [FerretCode]
+updated: '2026-07-05'
+---
+
 # Interface Control Document (ICD)
 
 *Full guidance: [Writing Interface Control Documents](../design_guidelines/writing_atps.md). Delete any section that doesn't apply*

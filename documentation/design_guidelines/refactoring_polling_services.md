@@ -1,3 +1,12 @@
+---
+title: Refactoring Polling-Based Modules to be Event Driven
+type: design-guideline
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Refactoring Polling-Based Modules to be Event Driven
 
 ## Document Control

@@ -1,3 +1,12 @@
+---
+title: Keeping the HAL Policy Free
+type: design-guideline
+subsystems: [flight-software]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Keeping the HAL Policy Free
 
 ## Document Control

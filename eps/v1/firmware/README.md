@@ -1,3 +1,12 @@
+---
+title: EPS v1 Firmware
+type: readme
+subsystems: [eps, flight-software]
+status: active
+authors: [ferretcode]
+updated: '2026-07-04'
+---
+
 # eps-firmware
 
 This directory contains the firmware for the EPS board.
