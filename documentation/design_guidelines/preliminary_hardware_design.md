@@ -1,3 +1,12 @@
+---
+title: Preliminary Hardware Design Guidelines
+type: design-guideline
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Preliminary Hardware Design Guidelines
 
 ## Document Control

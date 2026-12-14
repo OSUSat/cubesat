@@ -1,3 +1,12 @@
+---
+title: Acceptance Test Procedure (ATP)
+type: template
+subsystems: [all]
+status: active
+authors: [FerretCode]
+updated: '2026-07-05'
+---
+
 # Acceptance Test Procedure (ATP)
 
 *Full guidance: [Writing Acceptance Test Procedures](../design_guidelines/writing_atps.md). Delete any test category below that doesn't apply*

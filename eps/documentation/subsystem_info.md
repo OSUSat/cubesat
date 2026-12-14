@@ -1,3 +1,12 @@
+---
+title: Electrical Power System — subsystem info
+type: subsystem-info
+subsystems: [eps]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Subsystem Info
 
 # EPS Subsystem

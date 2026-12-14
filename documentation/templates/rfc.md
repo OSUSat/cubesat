@@ -1,3 +1,12 @@
+---
+title: Rfc template
+type: template
+subsystems: [all]
+status: active
+authors: [FerretCode]
+updated: '2026-10-19'
+---
+
 # Request For Comment
 
 - Title: RFC [Number]: [Title]

@@ -1,0 +1,17 @@
+name: Notify knowledge base
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger knowledgebase rebuild
+        env:
+          GH_TOKEN: ${{ secrets.KB_DISPATCH_TOKEN }}
+        run: |
+          gh api repos/OSUSat/knowledgebase/dispatches \
+            -f event_type=cubesat-updated \
+            -f "client_payload[sha]=${{ github.sha }}"

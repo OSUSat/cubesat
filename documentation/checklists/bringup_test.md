@@ -1,3 +1,12 @@
+---
+title: Bring-Up / Test Checklist
+type: checklist
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Bring-Up / Test Checklist
 *Pass/fail only.*
 

@@ -1,3 +1,12 @@
+---
+title: Schematic Review Checklist
+type: checklist
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Schematic Review Checklist
 *Pass/fail only.*
 

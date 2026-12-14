@@ -1,3 +1,12 @@
+---
+title: 'EPS design review: V1R1 bugs'
+type: design-review
+subsystems: [eps]
+status: active
+authors: [FerretCode]
+updated: '2026-07-05'
+---
+
 - Change 100k resistor on VSYS load switch enable pull-up resistor to 10k
 - 50k resistor on current limit (CLIM) pins on each LTC4415 are outside the 125-1000 ohm range. Swap for 100-160 ohm resistor or short to GND for 6A limit.
 - Swap 3.3v and 5v silkscreen labels on voltage regulators

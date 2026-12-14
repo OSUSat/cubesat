@@ -1,3 +1,12 @@
+---
+title: Backplane & Integration — subsystem info
+type: subsystem-info
+subsystems: [backplane]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Subsystem Info
 
 # Backplane Subsystem

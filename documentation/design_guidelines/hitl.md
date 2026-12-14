@@ -1,3 +1,12 @@
+---
+title: Hardware-In-The-Loop Testing (HITL)
+type: design-guideline
+subsystems: [flight-software]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Hardware-In-The-Loop Testing (HITL)
 
 ## Document Control

@@ -1,3 +1,12 @@
+---
+title: Comms Link Budget Brainstorming & Analysis
+type: spec
+subsystems: [comms]
+status: active
+authors: [Ethan Eggert, Jackson Brown, Nick Alves]
+updated: '2026-09-26'
+---
+
 # Comms Link Budget Brainstorming & Analysis
 
 ## Document Control

@@ -1,3 +1,12 @@
+---
+title: Firmware Service Checklist
+type: checklist
+subsystems: [flight-software]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Firmware Service Checklist
 *Pass/fail only.*
 

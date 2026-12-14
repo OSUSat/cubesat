@@ -1,3 +1,12 @@
+---
+title: Writing Interface Control Documents (ICDs)
+type: design-guideline
+subsystems: [all]
+status: active
+authors: [Ethan Eggert]
+updated: '2026-07-05'
+---
+
 # Writing Interface Control Documents (ICDs)
 
 ## Document Control
