@@ -1173,16 +1173,6 @@
 		)
 		(uuid "02e0feee-4e15-443e-a9a8-7f33cfafa0f4")
 	)
-	(text "Choose a 220pF\nto avoid $3 feeder\nfee. Double check\nwith datasheet to ensure\nthe value will work"
-		(exclude_from_sim no)
-		(at 186.436 94.234 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "1aaa0249-a4c9-4058-8c27-7dd6e31fb4a4")
-	)
 	(text "Current ripple for 2.4 uH is around 2.5 A\nUsing the curve of inductance and current on 744325240 datasheet, \ncurrent ripple would be 2.72 at a load of 6 A"
 		(exclude_from_sim no)
 		(at 180.086 146.05 0)
@@ -1237,9 +1227,9 @@
 		)
 		(uuid "7c21e550-0b54-4ab5-a792-84d0c50cdafd")
 	)
-	(text "Inductor is set as Würth 744325240, as recommended in the datasheet\nfor 3v3 output 400 kHz\n"
+	(text "Inductor is set as Würth 744325240, as recommended in the datasheet\nfor 3v3 output 400 kHz. Coilank APZBX1050M2R4 seems to be a drop in\nand better stocked by JLCPCB"
 		(exclude_from_sim no)
-		(at 178.562 138.938 0)
+		(at 178.562 137.668 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2061,6 +2051,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 78.74) (xy 62.23 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d77eaf8b-dab3-4f8c-9c1c-955837c5dcf1")
+	)
+	(wire
+		(pts
 			(xy 62.23 100.33) (xy 71.12 100.33)
 		)
 		(stroke
@@ -2208,16 +2208,6 @@
 			(type default)
 		)
 		(uuid "f61d00b0-3375-4880-b301-a2b8ba69ab3e")
-	)
-	(wire
-		(pts
-			(xy 62.23 78.74) (xy 62.23 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f780f768-0c55-4799-a6f2-953d5809b304")
 	)
 	(wire
 		(pts
@@ -2643,7 +2633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00b1167a-2447-4ed9-8226-22459bb42419")
-		(property "Reference" "C99"
+		(property "Reference" "C85"
 			(at 194.056 80.518 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2653,7 +2643,7 @@
 				)
 			)
 		)
-		(property "Value" "150pF"
+		(property "Value" "220p"
 			(at 194.056 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2716,7 +2706,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C99")
+					(reference "C85")
 					(unit 1)
 				)
 			)
@@ -2733,9 +2723,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "11e34363-7599-49b5-bb30-53203f94b945")
-		(property "Reference" "C94"
-			(at 251.968 73.66 0)
+		(uuid "0365ad16-30a5-4d5f-8e88-7fe68562e6ee")
+		(property "Reference" "C91"
+			(at 251.714 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2746,7 +2736,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 251.968 76.2 0)
+			(at 251.714 74.0411 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2789,16 +2779,47 @@
 				)
 			)
 		)
+		(property "LCSC PN" "C307331"
+			(at 254 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "50V"
+			(at 249.682 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 248.92 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
-			(uuid "6fc6ea00-498a-4663-b150-6f6c4398ba8f")
+			(uuid "f024c0f2-ae32-4b10-bb06-5554f1d0e0b2")
 		)
 		(pin "1"
-			(uuid "27fa390e-37bf-4770-8516-b2aa3faf2f18")
+			(uuid "f5d82b8c-7da8-41bf-96e9-fb9d564af727")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C94")
+					(reference "C91")
 					(unit 1)
 				)
 			)
@@ -2806,7 +2827,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 62.23 76.2 0)
+		(at 262.89 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2814,31 +2836,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "23fd0f58-b389-4b3d-9d01-5cf0beff2917")
-		(property "Reference" "C84"
-			(at 59.69 75.0569 0)
+		(uuid "10949493-8970-45c1-b61a-d94b3f09b931")
+		(property "Reference" "C92"
+			(at 260.604 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "22u"
-			(at 59.69 77.5969 0)
+		(property "Value" "100n"
+			(at 260.604 74.0411 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 62.23 76.2 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2849,7 +2871,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 76.2 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2860,7 +2882,7 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 62.23 76.2 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2870,16 +2892,270 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "81d8894f-21fe-4d5f-93f4-55e72b376dae")
+		(property "LCSC PN" "C307331"
+			(at 262.89 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "50V"
+			(at 258.572 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 257.81 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "af0d05c6-81d3-4e06-a070-c016ea7765c3")
+			(uuid "84d9309f-f621-44c2-aa33-621a0089a373")
+		)
+		(pin "1"
+			(uuid "b40c80c1-e299-49ac-b335-14ff95ed7aee")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C84")
+					(reference "C92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 162.56 83.82 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b95e337-d489-4da6-a914-0e6f5e7ed93d")
+		(property "Reference" "R108"
+			(at 160.274 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 161.29 81.788 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 162.56 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 162.56 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 163.068 86.106 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 162.814 87.884 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C25744"
+			(at 162.56 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8a025da5-f1c0-46b6-8d0e-25dfd4c0951b")
+		)
+		(pin "1"
+			(uuid "395bdf61-2008-435b-9287-4beeaf877046")
+		)
+		(instances
+			(project "eps"
+				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
+					(reference "R108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 109.22 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f684c85-fd9b-4c76-ab5e-53ddb34f89d1")
+		(property "Reference" "R121"
+			(at 109.474 83.566 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120k"
+			(at 109.474 85.344 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 109.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 109.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C25750"
+			(at 109.22 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 109.22 87.122 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 109.22 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0a85c4f-8e02-4a0b-b26a-d23c28b2d40a")
+		)
+		(pin "2"
+			(uuid "d1824350-236f-45df-9164-fba345ffac24")
+		)
+		(instances
+			(project "eps"
+				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -2896,8 +3172,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a3e394d-3788-4f0e-a240-7d397afba628")
-		(property "Reference" "C89"
-			(at 207.01 73.7869 0)
+		(property "Reference" "C86"
+			(at 207.01 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2908,7 +3184,7 @@
 			)
 		)
 		(property "Value" "47u"
-			(at 207.01 76.3269 0)
+			(at 207.01 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2951,6 +3227,37 @@
 				)
 			)
 		)
+		(property "LCSC PN" "C7472975"
+			(at 209.55 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "16V"
+			(at 204.978 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 204.47 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "183412ea-428d-460c-a005-743c375a668d")
 		)
@@ -2960,7 +3267,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C89")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -2977,8 +3284,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b079501-7870-49f1-98ef-fe7d34ea985b")
-		(property "Reference" "R122"
-			(at 119.888 72.39 90)
+		(property "Reference" "R107"
+			(at 123.19 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2988,7 +3295,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 124.714 72.39 90)
+			(at 123.19 71.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3030,9 +3337,19 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C201282"
+		(property "LCSC PN" "C17168"
 			(at 123.19 73.66 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 123.19 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3050,15 +3367,15 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R122")
+					(reference "R107")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 109.22 81.28 270)
+		(lib_id "Device:C_Small_US")
+		(at 245.11 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3066,29 +3383,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3cb0e1c2-b042-43d1-9520-eab406838975")
-		(property "Reference" "R121"
-			(at 108.966 85.598 90)
+		(uuid "3c284551-e9bf-4fde-af6b-784f296ca29c")
+		(property "Reference" "C90"
+			(at 243.078 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "120k"
-			(at 109.22 83.82 90)
+		(property "Value" "1u"
+			(at 243.078 74.422 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 109.22 81.28 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 245.11 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,7 +3418,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 81.28 0)
+			(at 245.11 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3109,8 +3428,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
-			(at 109.22 81.28 0)
+		(property "Description" "capacitor, small US symbol"
+			(at 245.11 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3120,9 +3439,141 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C201282"
-			(at 109.22 81.28 90)
+		(property "Rating" "50V"
+			(at 241.046 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 240.538 78.486 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C15849"
+			(at 245.11 74.93 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "02fb9225-a211-4075-b38f-324ce8eb9ab3")
+		)
+		(pin "1"
+			(uuid "1dd1a0bb-2e36-42e6-9a8b-152fda16c6d2")
+		)
+		(instances
+			(project "eps"
+				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
+					(reference "C90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 236.22 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42adbd72-9aab-4d27-a567-ca06de11132b")
+		(property "Reference" "C110"
+			(at 234.696 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10u"
+			(at 234.188 74.168 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 236.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 236.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C15850"
+			(at 236.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "25V"
+			(at 232.41 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 231.648 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3132,15 +3583,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "8dfaeaed-fea9-43b0-a117-57b50cecb152")
+			(uuid "049623cd-836e-4ae4-9f82-5a6d3f6b5c62")
 		)
 		(pin "2"
-			(uuid "1f5317f6-0b72-4e4d-9a56-d79a98186e75")
+			(uuid "60b3f99b-a35b-4f3f-8d03-30878cf526cb")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R121")
+					(reference "C110")
 					(unit 1)
 				)
 			)
@@ -3157,8 +3608,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "450033d6-53dd-4a35-82b5-73cc8dd4b8ed")
-		(property "Reference" "R125"
-			(at 184.404 82.042 90)
+		(property "Reference" "R111"
+			(at 184.15 82.042 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3168,7 +3619,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 184.15 83.82 90)
+			(at 184.15 84.074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3210,9 +3661,19 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C201282"
+		(property "LCSC PN" "C17168"
 			(at 184.15 86.36 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 184.15 88.646 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3230,89 +3691,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R125")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small_US")
-		(at 97.79 76.2 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "470813df-700e-4b7c-9ad6-0212980a62f5")
-		(property "Reference" "C88"
-			(at 95.758 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 95.758 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 97.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "capacitor, small US symbol"
-			(at 97.79 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e0c8f4ad-99cc-4eef-9842-3b71c2a949eb")
-		)
-		(pin "1"
-			(uuid "fe6ae54a-7999-4a8d-9261-0b0c2c456d8c")
-		)
-		(instances
-			(project "eps"
-				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C88")
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -3328,9 +3707,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "48730d77-0cc3-44cc-84c9-4136ae102ffd")
-		(property "Reference" "C90"
-			(at 215.9 73.7869 0)
+		(uuid "4705d237-da17-460a-b981-0840d29f8637")
+		(property "Reference" "C87"
+			(at 216.408 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3341,7 +3720,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 215.9 76.3269 0)
+			(at 216.408 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3384,34 +3763,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "96820075-6e5c-41b8-8ed5-4f162f45edc0")
-		)
-		(pin "2"
-			(uuid "57a33622-19b0-499d-80c4-6b06240edfe6")
-		)
-		(instances
-			(project "eps"
-				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C90")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 168.91 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4dff7a1c-946e-40ca-ab30-c3e69d5ebdd5")
-		(property "Reference" "R124"
-			(at 173.228 91.694 90)
+		(property "Breakdown Voltage" "25V"
+			(at 214.376 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3420,18 +3773,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 171.45 91.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 168.91 91.44 0)
+		(property "LCSC PN" "C45783"
+			(at 218.44 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3441,31 +3784,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 168.91 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 168.91 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" "C201282"
-			(at 168.91 91.44 90)
-			(hide yes)
+		(property "Package" "0805"
+			(at 213.614 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3475,15 +3795,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "521dc849-3bde-4101-9339-332f789adb78")
+			(uuid "f0dcd7d1-d8d4-4363-b198-36557576482d")
 		)
 		(pin "2"
-			(uuid "efee572d-ffca-435b-856e-ae22bdae8bac")
+			(uuid "b050c3c4-35a2-4c41-a3d3-beb4c2b86223")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R124")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -3491,8 +3811,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 88.9 76.2 0)
-		(mirror y)
+		(at 80.01 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3500,31 +3819,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "549a3129-5eab-4030-9314-99185d43d5b0")
-		(property "Reference" "C87"
-			(at 86.868 74.93 0)
+		(uuid "523a4301-1de0-4e38-97d9-60d260b36d83")
+		(property "Reference" "C79"
+			(at 77.978 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100n"
-			(at 86.868 77.47 0)
+		(property "Value" "22u"
+			(at 77.978 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 88.9 76.2 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 80.01 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3535,7 +3854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 76.2 0)
+			(at 80.01 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3546,7 +3865,7 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 88.9 76.2 0)
+			(at 80.01 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3556,16 +3875,47 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "db27421b-3f7d-42c8-b82e-ff2da1415606")
+		(property "Breakdown Voltage" "25V"
+			(at 75.946 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C45783"
+			(at 80.01 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 75.184 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "7da23ca1-43dd-4e64-a2dd-ac6ed830e394")
+			(uuid "310902d6-b124-480b-8a96-48c7aef9371c")
+		)
+		(pin "2"
+			(uuid "6bf2262d-ab55-40ec-be1e-5a4f3c8daa2a")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C87")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -3583,7 +3933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5eb92d78-a1a4-4d21-8da5-6cca79fe929c")
-		(property "Reference" "U20"
+		(property "Reference" "U18"
 			(at 142.24 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3626,6 +3976,17 @@
 			)
 		)
 		(property "Description" "4.5V-17V Input, 8A Synchronous Step-Down SWIFT Converter, Adjustable Output, 400kHz/800kHz/1.2MHz Switching Frequency, Texas VQFN-18"
+			(at 142.24 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C473367"
 			(at 142.24 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3693,7 +4054,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "U20")
+					(reference "U18")
 					(unit 1)
 				)
 			)
@@ -3701,8 +4062,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 236.22 74.93 0)
-		(mirror y)
+		(at 71.12 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3710,31 +4070,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "615fc515-3f50-4d3b-8b89-371c7c6d2eeb")
-		(property "Reference" "C92"
-			(at 234.188 73.66 0)
+		(uuid "6e511d48-de41-4c1b-b50c-498da1e06c99")
+		(property "Reference" "C78"
+			(at 69.088 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 234.188 76.2 0)
+		(property "Value" "22u"
+			(at 69.088 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 236.22 74.93 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 71.12 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3745,7 +4105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 74.93 0)
+			(at 71.12 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3756,7 +4116,7 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 236.22 74.93 0)
+			(at 71.12 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3766,16 +4126,47 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "51382706-b36b-4acc-8452-5d8ea1169906")
+		(property "Breakdown Voltage" "25V"
+			(at 67.056 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C45783"
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 66.294 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "6acaf40a-e471-4556-9a9f-2d7727a84f8e")
+			(uuid "c46d5092-df1a-4c81-b643-2acd53b60fd3")
+		)
+		(pin "2"
+			(uuid "4986841d-d6ab-4d94-a4b2-3551bc1c1416")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C92")
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -3792,8 +4183,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f9e6fa0-4394-4654-be53-fc7494ea93b9")
-		(property "Reference" "R120"
-			(at 99.822 87.376 90)
+		(property "Reference" "R105"
+			(at 100.584 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3803,7 +4194,7 @@
 			)
 		)
 		(property "Value" "51k"
-			(at 101.6 87.63 90)
+			(at 100.33 88.392 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3845,9 +4236,29 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C201282"
+		(property "LCSC PN" "C25794"
 			(at 104.14 87.63 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 100.33 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 100.33 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3865,15 +4276,15 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R120")
+					(reference "R105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small_US")
-		(at 160.02 73.66 270)
+		(lib_id "Device:R_Small_US")
+		(at 168.91 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3881,29 +4292,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7fcb7f2e-6a1e-4d55-a1cd-0fb1630d8c54")
-		(property "Reference" "C98"
-			(at 156.972 72.39 90)
+		(uuid "73ef9c8f-1cf7-4963-affa-3d8ae05e3a3c")
+		(property "Reference" "R109"
+			(at 170.434 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 163.576 72.39 90)
+		(property "Value" "10k"
+			(at 170.434 90.678 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 160.02 73.66 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 168.91 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3914,7 +4327,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 73.66 0)
+			(at 168.91 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,8 +4337,8 @@
 				)
 			)
 		)
-		(property "Description" "capacitor, small US symbol"
-			(at 160.02 73.66 0)
+		(property "Description" "Resistor, small US symbol"
+			(at 168.91 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,8 +4348,28 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C2168933"
-			(at 160.02 73.66 0)
+		(property "Tolerance" "1%"
+			(at 171.958 92.456 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 172.974 94.234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C25744"
+			(at 168.91 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,96 +4380,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "58c77b3b-c231-4b22-b994-d9fc9b51d6e7")
+			(uuid "a000e62a-ca7d-4b37-8db4-a18f13d75f9f")
 		)
 		(pin "1"
-			(uuid "85f4eb15-451e-4e3e-bdf5-94bc48d05082")
+			(uuid "6ae26946-dfb7-42dc-8917-9e9f34adb200")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C98")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small_US")
-		(at 80.01 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b1821fa-78d9-4fd3-ba24-72a37b98880e")
-		(property "Reference" "C86"
-			(at 77.47 75.0569 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "22u"
-			(at 77.47 77.5969 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 80.01 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "capacitor, small US symbol"
-			(at 80.01 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06b7f3bb-a7bf-4533-a86a-7f8b68ff717d")
-		)
-		(pin "2"
-			(uuid "7c7fbc51-78ea-4900-a965-e4557a532403")
-		)
-		(instances
-			(project "eps"
-				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C86")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -4053,8 +4405,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a30bf305-2de9-4bde-9807-963ba570c0c8")
-		(property "Reference" "R126"
-			(at 184.404 74.422 90)
+		(property "Reference" "R110"
+			(at 184.404 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4064,7 +4416,7 @@
 			)
 		)
 		(property "Value" "45.3k"
-			(at 184.15 76.2 90)
+			(at 184.15 72.898 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4106,9 +4458,29 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C201282"
+		(property "LCSC PN" "C2933099"
 			(at 184.15 78.74 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 184.15 74.676 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 184.15 76.454 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4126,7 +4498,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R126")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -4134,8 +4506,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 262.89 74.93 0)
-		(mirror y)
+		(at 62.23 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4143,90 +4514,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a4da3262-7ee9-4a5f-9493-7a2c0a553d6c")
-		(property "Reference" "C95"
-			(at 260.858 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 260.858 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 262.89 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "capacitor, small US symbol"
-			(at 262.89 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "15ccda56-29ac-4ffa-9251-75203a5cbc3e")
-		)
-		(pin "1"
-			(uuid "84472b1b-cd0b-4c6d-9412-acee5abe92af")
-		)
-		(instances
-			(project "eps"
-				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C95")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small_US")
-		(at 71.12 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b80e63cf-97b4-457f-8b6c-e15590b46135")
-		(property "Reference" "C85"
-			(at 68.58 75.0569 0)
+		(uuid "b5a117b1-bb91-4f55-a392-fd79983c81b2")
+		(property "Reference" "C77"
+			(at 60.198 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4237,7 +4527,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 68.58 77.5969 0)
+			(at 60.198 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4248,7 +4538,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 71.12 76.2 0)
+			(at 62.23 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4259,7 +4549,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 76.2 0)
+			(at 62.23 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4270,7 +4560,7 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 71.12 76.2 0)
+			(at 62.23 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,16 +4570,47 @@
 				)
 			)
 		)
+		(property "Breakdown Voltage" "25V"
+			(at 58.166 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C45783"
+			(at 62.23 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 57.404 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "fcf542d4-a4cc-497c-9784-de0b76da159d")
+			(uuid "54c03d6b-cb25-4f04-9a3d-033a0e549f85")
 		)
 		(pin "2"
-			(uuid "faa99fd3-c4ad-4969-bdbd-adafdac3cdac")
+			(uuid "623f7ad5-75bf-4da4-aac4-81caf03b7ac7")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C85")
+					(reference "C77")
 					(unit 1)
 				)
 			)
@@ -4305,10 +4626,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bc0e672b-9a67-4cf6-a6fc-2f294759293c")
-		(property "Reference" "C97"
-			(at 116.84 89.0269 0)
+		(property "Reference" "C82"
+			(at 116.84 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4318,8 +4638,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 116.84 91.5669 0)
+		(property "Value" "4.7u"
+			(at 116.84 91.0591 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4329,7 +4649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 114.3 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4362,9 +4682,29 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C2168933"
+		(property "LCSC PN" "C19666"
 			(at 114.3 90.17 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "16V"
+			(at 118.872 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 119.38 94.488 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4382,7 +4722,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C97")
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -4399,7 +4739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c30b5b58-c700-42c1-9392-70d5b79e004c")
-		(property "Reference" "TP15"
+		(property "Reference" "TP12"
 			(at 154.94 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4460,7 +4800,120 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "TP15")
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 88.9 76.2 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8b590ed-60a7-4e8c-aab0-832c3b31c4f2")
+		(property "Reference" "C80"
+			(at 86.614 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 86.614 75.3111 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 88.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 88.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C307331"
+			(at 88.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "50V"
+			(at 84.582 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 83.82 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e2ff65de-8ad7-4874-bf9a-a46bc9fe2090")
+		)
+		(pin "1"
+			(uuid "34b4c5bc-d4eb-433b-918e-3bfa90e98b82")
+		)
+		(instances
+			(project "eps"
+				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
+					(reference "C80")
 					(unit 1)
 				)
 			)
@@ -4477,8 +4930,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d42058c1-ebcc-4c52-a1b0-350fe580ac88")
-		(property "Reference" "R127"
-			(at 196.469 75.057 0)
+		(property "Reference" "R112"
+			(at 195.58 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4488,7 +4941,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 196.596 76.962 0)
+			(at 195.58 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4530,9 +4983,19 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C201282"
+		(property "LCSC PN" "C17168"
 			(at 199.39 76.2 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 195.58 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4550,7 +5013,7 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R127")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -4568,7 +5031,7 @@
 		(dnp no)
 		(uuid "d9dcec2c-d5c4-421f-a755-3787a43debd9")
 		(property "Reference" "L3"
-			(at 172.7199 67.31 0)
+			(at 173.99 66.548 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4588,7 +5051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Wuerth_HCI-1050"
+		(property "Footprint" "Inductor_SMD:L_Wuerth_HCI-1040"
 			(at 172.72 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4621,9 +5084,19 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C63354"
+		(property "LCSC PN" "C54623453"
 			(at 172.72 68.58 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Saturation Current" "17A"
+			(at 172.72 71.882 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4649,6 +5122,118 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
+		(at 124.46 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ea150e11-435d-4444-9976-72b1f57babbe")
+		(property "Reference" "C83"
+			(at 126.746 89.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47n"
+			(at 126.746 90.932 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 124.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 124.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C1622"
+			(at 124.46 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "50V"
+			(at 128.778 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 129.286 94.488 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b9457cd-3295-487a-86f0-807a99a174b4")
+		)
+		(pin "1"
+			(uuid "b3a7563b-0c22-45b3-b7a1-9ad6f2defec5")
+		)
+		(instances
+			(project "eps"
+				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
+					(reference "C83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
 		(at 227.33 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -4657,9 +5242,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "de77824d-e655-4f7d-bb14-3ef2f885b8ca")
-		(property "Reference" "C91"
-			(at 224.79 73.7869 0)
+		(uuid "ec7d3ca7-32a1-4c80-9e0d-d96823d63a1c")
+		(property "Reference" "C109"
+			(at 225.806 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4670,7 +5255,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 224.79 76.3269 0)
+			(at 225.298 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4713,16 +5298,47 @@
 				)
 			)
 		)
+		(property "LCSC PN" "C15850"
+			(at 227.33 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "25V"
+			(at 223.52 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 222.758 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
-			(uuid "2690d05e-f355-43b7-9d07-c8f01f60cb3a")
+			(uuid "8aa86414-d33b-4b9c-8260-27bc2213974e")
 		)
 		(pin "2"
-			(uuid "033e6738-bb69-4617-98b1-99097989af67")
+			(uuid "f9078315-213d-490d-b63d-149b6cd4bace")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C91")
+					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -4730,7 +5346,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 124.46 90.17 0)
+		(at 160.02 73.66 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4738,9 +5355,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ea150e11-435d-4444-9976-72b1f57babbe")
-		(property "Reference" "C96"
-			(at 126.746 89.154 0)
+		(uuid "ed5dc5b0-164f-4af3-b3b5-ab1afcd4502e")
+		(property "Reference" "C99"
+			(at 154.94 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4750,8 +5367,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47nF"
-			(at 126.746 91.694 0)
+		(property "Value" "100n"
+			(at 161.036 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4762,7 +5379,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 124.46 90.17 0)
+			(at 160.02 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4773,7 +5390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 90.17 0)
+			(at 160.02 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4784,7 +5401,7 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 124.46 90.17 0)
+			(at 160.02 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4794,9 +5411,29 @@
 				)
 			)
 		)
-		(property "LCSC PN" "C2168933"
-			(at 124.46 90.17 0)
+		(property "LCSC PN" "C307331"
+			(at 160.02 73.66 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "50V"
+			(at 156.972 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 163.576 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4806,187 +5443,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "7b9457cd-3295-487a-86f0-807a99a174b4")
+			(uuid "306d6320-c69a-41fd-9bf7-e842ae8b1771")
 		)
 		(pin "1"
-			(uuid "b3a7563b-0c22-45b3-b7a1-9ad6f2defec5")
+			(uuid "39ac4a26-57c5-4e87-a701-6b72669e2b61")
 		)
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C96")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 162.56 83.82 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f3bf7dab-beca-42b7-b7e1-d3634a3750b2")
-		(property "Reference" "R123"
-			(at 162.306 88.138 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 162.56 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 162.56 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 162.56 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC PN" "C201282"
-			(at 162.56 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "734dd0e5-2391-4e17-958d-23e45728de8f")
-		)
-		(pin "2"
-			(uuid "24f63d40-3669-4204-804f-48ce33279c9d")
-		)
-		(instances
-			(project "eps"
-				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "R123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small_US")
-		(at 245.11 74.93 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f641146b-166d-4650-9727-e9914d79efd9")
-		(property "Reference" "C93"
-			(at 243.078 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 243.078 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 245.11 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 245.11 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "capacitor, small US symbol"
-			(at 245.11 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bd8e8521-d989-4491-8706-2d25475f1d88")
-		)
-		(pin "1"
-			(uuid "81d1320b-1505-43c0-9c7e-946a521f8f5b")
-		)
-		(instances
-			(project "eps"
-				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "C93")
+					(reference "C99")
 					(unit 1)
 				)
 			)
@@ -5004,7 +5469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa1e1ed4-929f-41a2-baa5-8f86d8fb28a5")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR098"
 			(at 144.78 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5065,7 +5530,120 @@
 		(instances
 			(project "eps"
 				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
-					(reference "#PWR099")
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 97.79 76.2 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fef72769-e007-40a1-aba3-461d2c2b8065")
+		(property "Reference" "C81"
+			(at 95.504 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 95.504 75.3111 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 97.79 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 97.79 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC PN" "C307331"
+			(at 97.79 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Breakdown Voltage" "50V"
+			(at 93.472 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 92.71 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "82a482ca-5907-4163-8477-c3db9bc7d2e9")
+		)
+		(pin "1"
+			(uuid "77a9a9de-bf91-4e37-aa63-5d277d4fe6c6")
+		)
+		(instances
+			(project "eps"
+				(path "/b20f5a9e-495e-48d8-8648-bd5c7d9b4620/96a13857-fd07-4f19-ad6b-528aa68db3af"
+					(reference "C81")
 					(unit 1)
 				)
 			)
