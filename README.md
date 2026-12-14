@@ -1,12 +1,3 @@
----
-title: Oregon State University (OSU) AIAA OSUSat/SCRT Climate Science CubeSat
-type: readme
-subsystems: [all]
-status: active
-authors: [FerretCode]
-updated: '2026-09-04'
----
-
 # Oregon State University (OSU) AIAA OSUSat/SCRT Climate Science CubeSat
 
 Welcome to the central repository for the **OSUSat Climate Science CubeSat** project. This repository contains the hardware designs, firmware, and documentation for the sub-systems comprising the satellite.
